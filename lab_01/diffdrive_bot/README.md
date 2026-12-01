@@ -1,14 +1,4 @@
-**Program:** BSc in Software Engineering
-
-**Course:** Introduction to Robotics and Intelligent Systems
-
-**Lecturer:** Mohammed Sraj (MSc AI)
-
-**Lab Assistant:** Mohammed Sraj (MSc AI)
-
-**Academic year:** 2026
-
-# diffdrive_bot: ROS 2 and Gazebo Lab
+# diffdrive_bot
 
 This is the second part of [Lab 1](../README.md). It shows the ROS 2 ideas from the turtlesim
 tutorials again, this time on a complete, working robot in the Gazebo simulator.
@@ -21,31 +11,12 @@ The nodes talk to each other with a message, a service and an action, which are 
 The whole robot is described in one file, [urdf/diffdrive_bot.urdf.xacro](urdf/diffdrive_bot.urdf.xacro).
 RViz and Gazebo both read this file, so a change you make there shows up in both.
 
-## What you need
-
-- Ubuntu 22.04 with ROS 2 Humble installed (the `ros-humble-desktop` package).
-- Gazebo Harmonic and the ROS 2 packages that connect it to Humble. They come from the Gazebo apt
-  repository, not the ROS one, so add that repository first:
-
-```bash
-sudo curl https://packages.osrfoundation.org/gazebo.gpg --output /usr/share/keyrings/pkgs-osrf-archive-keyring.gpg
-echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/pkgs-osrf-archive-keyring.gpg] http://packages.osrfoundation.org/gazebo/ubuntu-stable $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/gazebo-stable.list > /dev/null
-sudo apt update
-sudo apt install ros-humble-ros-gzharmonic ros-humble-xacro ros-humble-joint-state-publisher-gui ros-humble-teleop-twist-keyboard
-```
-
-Install these packages with apt as shown rather than with `rosdep install`. rosdep would also install
-the `ros-humble-ros-gz` packages, which are built for an older Gazebo and conflict with the Harmonic ones.
-
 ## Step 1: Build the packages
 
-The `lab_01` folder of the repository holds two packages, diffdrive_bot and lab_interfaces. Create a
-workspace, clone the repository into its `src` folder, and build:
+With the [Lab 1 requirements](../README.md#requirements) installed and the repository cloned as in the
+[course README](../../README.md#installation), build this lab's packages:
 
 ```bash
-source /opt/ros/humble/setup.bash
-mkdir -p ~/ros2_ws/src && cd ~/ros2_ws/src
-git clone https://github.com/berito/intro_robotics_intelligent_systems_labs.git
 cd ~/ros2_ws
 colcon build --symlink-install --packages-up-to diffdrive_bot
 source install/setup.bash

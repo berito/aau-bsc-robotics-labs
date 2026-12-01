@@ -6,6 +6,10 @@ log/
 # Python
 __pycache__/
 *.pyc
+.venv/
+
+# Model weights, downloaded by each lab's setup script
+*.pt
 
 # Editor settings and indexes, specific to each machine
 .vscode/

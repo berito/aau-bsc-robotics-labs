@@ -1,13 +1,3 @@
-**Program:** BSc in Software Engineering
-
-**Course:** Introduction to Robotics and Intelligent Systems
-
-**Lecturer:** Mohammed Sraj (MSc AI)
-
-**Lab Assistant:** Mohammed Sraj (MSc AI)
-
-**Academic year:** 2026
-
 # Lab 1 Exercise: Program diffdrive_bot
 
 In this exercise you first give diffdrive_bot two more sensors, a depth camera and an IMU, by
@@ -48,8 +38,8 @@ Create the folder and copy the lab packages into it:
 ```bash
 cd ~/ros2_ws/src
 mkdir lab1_exercise
-cp -r intro_robotics_intelligent_systems_labs/lab_01/diffdrive_bot intro_robotics_intelligent_systems_labs/lab_01/lab_interfaces lab1_exercise/
-touch intro_robotics_intelligent_systems_labs/lab_01/COLCON_IGNORE
+cp -r aau-bsc-robotics-labs/lab_01/diffdrive_bot aau-bsc-robotics-labs/lab_01/lab_interfaces lab1_exercise/
+touch aau-bsc-robotics-labs/lab_01/COLCON_IGNORE
 ```
 
 colcon refuses to build two packages with the same name, so the `COLCON_IGNORE` file tells it to skip
