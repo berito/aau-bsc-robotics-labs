@@ -10,6 +10,8 @@ __pycache__/
 
 # Model weights, downloaded by each lab's setup script
 *.pt
+*.task
+vosk-model-*/
 
 # Editor settings and indexes, specific to each machine
 .vscode/
@@ -24,3 +26,7 @@ frames*.gv
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# TensorBoard logs and MuJoCo error logs written by the Lab 5 scripts
+runs/
+MUJOCO_LOG.TXT

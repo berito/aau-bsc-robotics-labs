@@ -34,6 +34,13 @@ Institute of Technology, Addis Ababa University, academic year 2026. Part-time L
    - Navigation to goals with Nav2, from RViz and from a waypoint patrol node
    - Three robots in one world, driven to goals by a central node and by a node on each robot
    - The communication graph of the robots, and rendezvous with the consensus algorithm
+5. [Lab 5: Reinforcement learning (optional)](lab_05)
+   - MuJoCo Hopper and Walker2d robots trained to move forward with PPO from Stable-Baselines3
+   - Other Stable-Baselines3 algorithms and parallel environments, chosen by option
+   - Learning curves in TensorBoard and the trained policies in the MuJoCo viewer
+6. [Lab 6: Human-robot interaction](lab_06)
+   - `diffdrive_bot` in Gazebo driven by spoken commands, recognized offline with Vosk
+   - The same commands as hand gestures on the webcam, recognized with MediaPipe
 
 ## Prerequisites
 
