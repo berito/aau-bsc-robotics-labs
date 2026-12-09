@@ -19,6 +19,9 @@ Institute of Technology, Addis Ababa University, academic year 2026. Part-time L
    - A differential-drive robot with a lidar and a camera, described in URDF and simulated in Gazebo
    - Python nodes that use a custom message, service and action
 2. [Lab 2: Motion planning and control](lab_02)
+   - Kinematics of a differential-drive robot: wheel speeds to forward and turning speed and back
+   - A square driven open loop and closed loop, with the planned and driven paths in RViz
+   - Bang-bang, P and PID control: holding a distance from a wall and driving to a goal pose
    - Pick-and-place with a Franka FR3 arm and MoveIt 2, on mock hardware and in Gazebo
    - Joint-space goals, pose goals, Cartesian paths and attached collision objects
 3. [Lab 3: Perception and SLAM](lab_03)
@@ -26,9 +29,11 @@ Institute of Technology, Addis Ababa University, academic year 2026. Part-time L
    - Detections and masks published as ROS 2 messages and shown in RViz
    - A safety stop that halts the robot when an object is in its path
    - A TurtleBot3 Burger mapping a world with slam_toolbox
-4. [Lab 4: Localization and navigation](lab_04)
+4. [Lab 4: Localization, navigation and multi-robot systems](lab_04)
    - AMCL localization on the map from Lab 3
    - Navigation to goals with Nav2, from RViz and from a waypoint patrol node
+   - Three robots in one world, driven to goals by a central node and by a node on each robot
+   - The communication graph of the robots, and rendezvous with the consensus algorithm
 
 ## Prerequisites
 

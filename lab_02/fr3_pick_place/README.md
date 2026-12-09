@@ -5,7 +5,7 @@ drops each into a basket, on mock hardware in RViz (kinematic, MoveIt attaches t
 in Gazebo Harmonic (the fingers hold the cubes by friction and the cubes fall into the basket).
 The object positions are known: they come from the parameters, not from a camera.
 
-Build and requirements: [Lab 2 README](../README.md).
+Build and requirements: [Lab 2 README](../README.md#part-2-pick-and-place-with-the-franka-fr3).
 
 ## Usage
 

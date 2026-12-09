@@ -1,0 +1,47 @@
+# Parameters of the task nodes, with their default values. Edit a value, then pass the file to a
+# node:
+#   ros2 run motion_control square --ros-args --params-file <path to this file>
+
+square:
+  ros__parameters:
+    mode: closed              # open or closed
+    feedback: ground_truth    # ground_truth or odom
+    controller: p             # p or pid
+    side: 1.0                 # m
+    speed: 0.2                # m/s
+    turn_rate: 0.5            # rad/s
+    kp_distance: 1.0
+    ki_distance: 0.0
+    kd_distance: 0.0
+    kp_heading: 1.5
+    ki_heading: 0.0
+    kd_heading: 0.0
+
+distance_hold:
+  ros__parameters:
+    controller: p             # bang_bang, p or pid
+    kp: 1.0
+    ki: 0.0
+    kd: 0.0
+    setpoint: 1.0             # m
+    start_distance: 2.0       # m
+    duration: 12.0            # s
+    max_speed: 0.3            # m/s
+
+go_to_goal:
+  ros__parameters:
+    goal_x: 1.5               # m
+    goal_y: 1.0               # m
+    goal_theta: 0.0           # rad
+    feedback: ground_truth    # ground_truth or odom
+    controller: p             # p or pid
+    kp_distance: 0.8
+    ki_distance: 0.0
+    kd_distance: 0.0
+    kp_heading: 2.0
+    ki_heading: 0.0
+    kd_heading: 0.0
+    max_speed: 0.4            # m/s
+    max_turn_rate: 1.0        # rad/s
+    position_tolerance: 0.03  # m
+    heading_tolerance: 0.03   # rad

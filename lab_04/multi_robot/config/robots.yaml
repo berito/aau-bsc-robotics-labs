@@ -1,0 +1,19 @@
+# The robots of the system. Start pose in the world frame: x and y in m, yaw in rad.
+# goal (x, y in m) is the target of goals.launch.py; a robot without one stays where it is.
+# The goal controllers drive straight to the goal, so the paths of two robots must not cross.
+robots:
+  - name: robot1
+    x: -3.0
+    y: 0.0
+    yaw: 0.0
+    goal: [-2.5, 3.0]
+  - name: robot2
+    x: -1.5
+    y: -0.5
+    yaw: 0.0
+    goal: [0.0, -3.0]
+  - name: robot3
+    x: 3.0
+    y: 0.5
+    yaw: 3.1416
+    goal: [2.5, 3.0]
